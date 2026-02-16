@@ -1,0 +1,17 @@
+C:\Users\naa5\Desktop\лабы C#\WPF\L1\UserValidationApp\UserValidationApp\bin\Debug\net8.0-windows\UserValidationApp.exe
+C:\Users\naa5\Desktop\лабы C#\WPF\L1\UserValidationApp\UserValidationApp\bin\Debug\net8.0-windows\UserValidationApp.deps.json
+C:\Users\naa5\Desktop\лабы C#\WPF\L1\UserValidationApp\UserValidationApp\bin\Debug\net8.0-windows\UserValidationApp.runtimeconfig.json
+C:\Users\naa5\Desktop\лабы C#\WPF\L1\UserValidationApp\UserValidationApp\bin\Debug\net8.0-windows\UserValidationApp.dll
+C:\Users\naa5\Desktop\лабы C#\WPF\L1\UserValidationApp\UserValidationApp\bin\Debug\net8.0-windows\UserValidationApp.pdb
+C:\Users\naa5\Desktop\лабы C#\WPF\L1\UserValidationApp\UserValidationApp\obj\Debug\net8.0-windows\UserValidationApp.Form1.resources
+C:\Users\naa5\Desktop\лабы C#\WPF\L1\UserValidationApp\UserValidationApp\obj\Debug\net8.0-windows\UserValidationApp.UserInputControl.resources
+C:\Users\naa5\Desktop\лабы C#\WPF\L1\UserValidationApp\UserValidationApp\obj\Debug\net8.0-windows\UserValidationApp.csproj.GenerateResource.cache
+C:\Users\naa5\Desktop\лабы C#\WPF\L1\UserValidationApp\UserValidationApp\obj\Debug\net8.0-windows\UserValidationApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\naa5\Desktop\лабы C#\WPF\L1\UserValidationApp\UserValidationApp\obj\Debug\net8.0-windows\UserValidationApp.AssemblyInfoInputs.cache
+C:\Users\naa5\Desktop\лабы C#\WPF\L1\UserValidationApp\UserValidationApp\obj\Debug\net8.0-windows\UserValidationApp.AssemblyInfo.cs
+C:\Users\naa5\Desktop\лабы C#\WPF\L1\UserValidationApp\UserValidationApp\obj\Debug\net8.0-windows\UserValidationApp.csproj.CoreCompileInputs.cache
+C:\Users\naa5\Desktop\лабы C#\WPF\L1\UserValidationApp\UserValidationApp\obj\Debug\net8.0-windows\UserValidationApp.dll
+C:\Users\naa5\Desktop\лабы C#\WPF\L1\UserValidationApp\UserValidationApp\obj\Debug\net8.0-windows\refint\UserValidationApp.dll
+C:\Users\naa5\Desktop\лабы C#\WPF\L1\UserValidationApp\UserValidationApp\obj\Debug\net8.0-windows\UserValidationApp.pdb
+C:\Users\naa5\Desktop\лабы C#\WPF\L1\UserValidationApp\UserValidationApp\obj\Debug\net8.0-windows\UserValidationApp.genruntimeconfig.cache
+C:\Users\naa5\Desktop\лабы C#\WPF\L1\UserValidationApp\UserValidationApp\obj\Debug\net8.0-windows\ref\UserValidationApp.dll
