@@ -1,0 +1,17 @@
+C:\Users\naa5\Desktop\лабы C#\WPF\L1\SinIntervalApp\SinIntervalApp\bin\Debug\net8.0-windows\SinIntervalApp.exe
+C:\Users\naa5\Desktop\лабы C#\WPF\L1\SinIntervalApp\SinIntervalApp\bin\Debug\net8.0-windows\SinIntervalApp.deps.json
+C:\Users\naa5\Desktop\лабы C#\WPF\L1\SinIntervalApp\SinIntervalApp\bin\Debug\net8.0-windows\SinIntervalApp.runtimeconfig.json
+C:\Users\naa5\Desktop\лабы C#\WPF\L1\SinIntervalApp\SinIntervalApp\bin\Debug\net8.0-windows\SinIntervalApp.dll
+C:\Users\naa5\Desktop\лабы C#\WPF\L1\SinIntervalApp\SinIntervalApp\bin\Debug\net8.0-windows\SinIntervalApp.pdb
+C:\Users\naa5\Desktop\лабы C#\WPF\L1\SinIntervalApp\SinIntervalApp\obj\Debug\net8.0-windows\SinIntervalApp.Form1.resources
+C:\Users\naa5\Desktop\лабы C#\WPF\L1\SinIntervalApp\SinIntervalApp\obj\Debug\net8.0-windows\SinIntervalApp.FormRange.resources
+C:\Users\naa5\Desktop\лабы C#\WPF\L1\SinIntervalApp\SinIntervalApp\obj\Debug\net8.0-windows\SinIntervalApp.csproj.GenerateResource.cache
+C:\Users\naa5\Desktop\лабы C#\WPF\L1\SinIntervalApp\SinIntervalApp\obj\Debug\net8.0-windows\SinIntervalApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\naa5\Desktop\лабы C#\WPF\L1\SinIntervalApp\SinIntervalApp\obj\Debug\net8.0-windows\SinIntervalApp.AssemblyInfoInputs.cache
+C:\Users\naa5\Desktop\лабы C#\WPF\L1\SinIntervalApp\SinIntervalApp\obj\Debug\net8.0-windows\SinIntervalApp.AssemblyInfo.cs
+C:\Users\naa5\Desktop\лабы C#\WPF\L1\SinIntervalApp\SinIntervalApp\obj\Debug\net8.0-windows\SinIntervalApp.csproj.CoreCompileInputs.cache
+C:\Users\naa5\Desktop\лабы C#\WPF\L1\SinIntervalApp\SinIntervalApp\obj\Debug\net8.0-windows\SinIntervalApp.dll
+C:\Users\naa5\Desktop\лабы C#\WPF\L1\SinIntervalApp\SinIntervalApp\obj\Debug\net8.0-windows\refint\SinIntervalApp.dll
+C:\Users\naa5\Desktop\лабы C#\WPF\L1\SinIntervalApp\SinIntervalApp\obj\Debug\net8.0-windows\SinIntervalApp.pdb
+C:\Users\naa5\Desktop\лабы C#\WPF\L1\SinIntervalApp\SinIntervalApp\obj\Debug\net8.0-windows\SinIntervalApp.genruntimeconfig.cache
+C:\Users\naa5\Desktop\лабы C#\WPF\L1\SinIntervalApp\SinIntervalApp\obj\Debug\net8.0-windows\ref\SinIntervalApp.dll
