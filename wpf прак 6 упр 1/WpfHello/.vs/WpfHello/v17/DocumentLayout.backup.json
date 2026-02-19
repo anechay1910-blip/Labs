@@ -1,0 +1,116 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Home\\Desktop\\\u0421#\\Lab3\\WPF\\WPF \u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F 6\\wpf \u043F\u0440\u0430\u043A 6 \u0443\u043F\u0440 1\\WpfHello\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F081746F-EFE9-4233-963E-22B0CA7449B2}|WpfHello\\WpfHello.csproj|c:\\users\\home\\desktop\\\u0441#\\lab3\\wpf\\wpf \u043F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F 6\\wpf \u043F\u0440\u0430\u043A 6 \u0443\u043F\u0440 1\\wpfhello\\wpfhello\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F081746F-EFE9-4233-963E-22B0CA7449B2}|WpfHello\\WpfHello.csproj|solutionrelative:wpfhello\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F081746F-EFE9-4233-963E-22B0CA7449B2}|WpfHello\\WpfHello.csproj|c:\\users\\home\\desktop\\\u0441#\\lab3\\wpf\\wpf \u043F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F 6\\wpf \u043F\u0440\u0430\u043A 6 \u0443\u043F\u0440 1\\wpfhello\\wpfhello\\mywindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F081746F-EFE9-4233-963E-22B0CA7449B2}|WpfHello\\WpfHello.csproj|solutionrelative:wpfhello\\mywindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F081746F-EFE9-4233-963E-22B0CA7449B2}|WpfHello\\WpfHello.csproj|c:\\users\\home\\desktop\\\u0441#\\lab3\\wpf\\wpf \u043F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F 6\\wpf \u043F\u0440\u0430\u043A 6 \u0443\u043F\u0440 1\\wpfhello\\wpfhello\\mywindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F081746F-EFE9-4233-963E-22B0CA7449B2}|WpfHello\\WpfHello.csproj|solutionrelative:wpfhello\\mywindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F081746F-EFE9-4233-963E-22B0CA7449B2}|WpfHello\\WpfHello.csproj|c:\\users\\home\\desktop\\\u0441#\\lab3\\wpf\\wpf \u043F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F 6\\wpf \u043F\u0440\u0430\u043A 6 \u0443\u043F\u0440 1\\wpfhello\\wpfhello\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F081746F-EFE9-4233-963E-22B0CA7449B2}|WpfHello\\WpfHello.csproj|solutionrelative:wpfhello\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F081746F-EFE9-4233-963E-22B0CA7449B2}|WpfHello\\WpfHello.csproj|c:\\users\\home\\desktop\\\u0441#\\lab3\\wpf\\wpf \u043F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F 6\\wpf \u043F\u0440\u0430\u043A 6 \u0443\u043F\u0440 1\\wpfhello\\wpfhello\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F081746F-EFE9-4233-963E-22B0CA7449B2}|WpfHello\\WpfHello.csproj|solutionrelative:wpfhello\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F081746F-EFE9-4233-963E-22B0CA7449B2}|WpfHello\\WpfHello.csproj|c:\\users\\home\\desktop\\\u0441#\\lab3\\wpf\\wpf \u043F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F 6\\wpf \u043F\u0440\u0430\u043A 6 \u0443\u043F\u0440 1\\wpfhello\\wpfhello\\customcommands.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F081746F-EFE9-4233-963E-22B0CA7449B2}|WpfHello\\WpfHello.csproj|solutionrelative:wpfhello\\customcommands.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CustomCommands.cs",
+              "DocumentMoniker": "C:\\Users\\Home\\Desktop\\\u0421#\\Lab3\\WPF\\WPF \u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F 6\\wpf \u043F\u0440\u0430\u043A 6 \u0443\u043F\u0440 1\\WpfHello\\WpfHello\\CustomCommands.cs",
+              "RelativeDocumentMoniker": "WpfHello\\CustomCommands.cs",
+              "ToolTip": "C:\\Users\\Home\\Desktop\\\u0421#\\Lab3\\WPF\\WPF \u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F 6\\wpf \u043F\u0440\u0430\u043A 6 \u0443\u043F\u0440 1\\WpfHello\\WpfHello\\CustomCommands.cs",
+              "RelativeToolTip": "WpfHello\\CustomCommands.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T13:03:53.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MyWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Home\\Desktop\\\u0421#\\Lab3\\WPF\\WPF \u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F 6\\wpf \u043F\u0440\u0430\u043A 6 \u0443\u043F\u0440 1\\WpfHello\\WpfHello\\MyWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfHello\\MyWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Home\\Desktop\\\u0421#\\Lab3\\WPF\\WPF \u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F 6\\wpf \u043F\u0440\u0430\u043A 6 \u0443\u043F\u0440 1\\WpfHello\\WpfHello\\MyWindow.xaml.cs",
+              "RelativeToolTip": "WpfHello\\MyWindow.xaml.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAuwDAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T22:04:16.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MyWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Home\\Desktop\\\u0421#\\Lab3\\WPF\\WPF \u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F 6\\wpf \u043F\u0440\u0430\u043A 6 \u0443\u043F\u0440 1\\WpfHello\\WpfHello\\MyWindow.xaml",
+              "RelativeDocumentMoniker": "WpfHello\\MyWindow.xaml",
+              "ToolTip": "C:\\Users\\Home\\Desktop\\\u0421#\\Lab3\\WPF\\WPF \u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F 6\\wpf \u043F\u0440\u0430\u043A 6 \u0443\u043F\u0440 1\\WpfHello\\WpfHello\\MyWindow.xaml",
+              "RelativeToolTip": "WpfHello\\MyWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-07T22:03:53.042Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Home\\Desktop\\\u0421#\\Lab3\\WPF\\WPF \u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F 6\\wpf \u043F\u0440\u0430\u043A 6 \u0443\u043F\u0440 1\\WpfHello\\WpfHello\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "WpfHello\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Home\\Desktop\\\u0421#\\Lab3\\WPF\\WPF \u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F 6\\wpf \u043F\u0440\u0430\u043A 6 \u0443\u043F\u0440 1\\WpfHello\\WpfHello\\MainWindow.xaml",
+              "RelativeToolTip": "WpfHello\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-07T13:54:58.84Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Home\\Desktop\\\u0421#\\Lab3\\WPF\\WPF \u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F 6\\wpf \u043F\u0440\u0430\u043A 6 \u0443\u043F\u0440 1\\WpfHello\\WpfHello\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfHello\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Home\\Desktop\\\u0421#\\Lab3\\WPF\\WPF \u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F 6\\wpf \u043F\u0440\u0430\u043A 6 \u0443\u043F\u0440 1\\WpfHello\\WpfHello\\MainWindow.xaml.cs",
+              "RelativeToolTip": "WpfHello\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAIwHIAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T13:54:56.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\Home\\Desktop\\\u0421#\\Lab3\\WPF\\WPF \u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F 6\\wpf \u043F\u0440\u0430\u043A 6 \u0443\u043F\u0440 1\\WpfHello\\WpfHello\\App.xaml",
+              "RelativeDocumentMoniker": "WpfHello\\App.xaml",
+              "ToolTip": "C:\\Users\\Home\\Desktop\\\u0421#\\Lab3\\WPF\\WPF \u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F 6\\wpf \u043F\u0440\u0430\u043A 6 \u0443\u043F\u0440 1\\WpfHello\\WpfHello\\App.xaml",
+              "RelativeToolTip": "WpfHello\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-07T20:24:38.003Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
