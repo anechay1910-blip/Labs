@@ -1,0 +1,28 @@
+D:\fo lean\for Studio_C#\Windows_Course\My_Windows_C#\Стартовые проекты\Calc_Starter\obj\Debug\WindowsCalculator.csprojAssemblyReference.cache
+D:\fo lean\for Studio_C#\Windows_Course\My_Windows_C#\Стартовые проекты\Calc_Starter\obj\Debug\SimpleCalculator.CalcUI.resources
+D:\fo lean\for Studio_C#\Windows_Course\My_Windows_C#\Стартовые проекты\Calc_Starter\obj\Debug\WindowsCalculator.csproj.GenerateResource.cache
+D:\fo lean\for Studio_C#\Windows_Course\My_Windows_C#\Стартовые проекты\Calc_Starter\obj\Debug\WindowsCalculator.csproj.CoreCompileInputs.cache
+C:\Users\Home\Desktop\С#\Lab3\WinForm\Calc_Starter\bin\Debug\WindowsCalculator.exe.config
+C:\Users\Home\Desktop\С#\Lab3\WinForm\Calc_Starter\bin\Debug\WindowsCalculator.exe
+C:\Users\Home\Desktop\С#\Lab3\WinForm\Calc_Starter\bin\Debug\WindowsCalculator.pdb
+C:\Users\Home\Desktop\С#\Lab3\WinForm\Calc_Starter\bin\Debug\CalculatorEngine.dll
+C:\Users\Home\Desktop\С#\Lab3\WinForm\Calc_Starter\bin\Debug\CalculatorEngine.pdb
+C:\Users\Home\Desktop\С#\Lab3\WinForm\Calc_Starter\obj\Debug\WindowsCalculator.csproj.AssemblyReference.cache
+C:\Users\Home\Desktop\С#\Lab3\WinForm\Calc_Starter\obj\Debug\SimpleCalculator.CalcUI.resources
+C:\Users\Home\Desktop\С#\Lab3\WinForm\Calc_Starter\obj\Debug\WindowsCalculator.csproj.GenerateResource.cache
+C:\Users\Home\Desktop\С#\Lab3\WinForm\Calc_Starter\obj\Debug\WindowsCalculator.csproj.CoreCompileInputs.cache
+C:\Users\Home\Desktop\С#\Lab3\WinForm\Calc_Starter\obj\Debug\WindowsC.BA9E91F8.Up2Date
+C:\Users\Home\Desktop\С#\Lab3\WinForm\Calc_Starter\obj\Debug\WindowsCalculator.exe
+C:\Users\Home\Desktop\С#\Lab3\WinForm\Calc_Starter\obj\Debug\WindowsCalculator.pdb
+C:\Users\naa5\Desktop\лабы C#\Calc_Starter\Calc_Starter\bin\Debug\CalculatorEngine.dll
+C:\Users\naa5\Desktop\лабы C#\Calc_Starter\Calc_Starter\bin\Debug\CalculatorEngine.pdb
+C:\Users\naa5\Desktop\лабы C#\Calc_Starter\Calc_Starter\obj\Debug\WindowsCalculator.csproj.AssemblyReference.cache
+C:\Users\naa5\Desktop\лабы C#\Calc_Starter\Calc_Starter\obj\Debug\SimpleCalculator.CalcUI.resources
+C:\Users\naa5\Desktop\лабы C#\Calc_Starter\Calc_Starter\obj\Debug\WindowsCalculator.csproj.GenerateResource.cache
+C:\Users\naa5\Desktop\лабы C#\Calc_Starter\Calc_Starter\obj\Debug\WindowsCalculator.csproj.CoreCompileInputs.cache
+C:\Users\naa5\Desktop\лабы C#\Calc_Starter\Calc_Starter\obj\Debug\WindowsCalculator.exe
+C:\Users\naa5\Desktop\лабы C#\Calc_Starter\Calc_Starter\obj\Debug\WindowsCalculator.pdb
+C:\Users\naa5\Desktop\лабы C#\Calc_Starter\Calc_Starter\bin\Debug\WindowsCalculator.exe.config
+C:\Users\naa5\Desktop\лабы C#\Calc_Starter\Calc_Starter\bin\Debug\WindowsCalculator.exe
+C:\Users\naa5\Desktop\лабы C#\Calc_Starter\Calc_Starter\bin\Debug\WindowsCalculator.pdb
+C:\Users\naa5\Desktop\лабы C#\Calc_Starter\Calc_Starter\obj\Debug\WindowsC.BA9E91F8.Up2Date

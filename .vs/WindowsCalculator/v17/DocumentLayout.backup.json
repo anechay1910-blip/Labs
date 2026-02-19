@@ -1,0 +1,102 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\naa5\\Desktop\\\u043B\u0430\u0431\u044B C#\\Calc_Starter\\Calc_Starter\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{429B62D7-A754-484E-90B9-FA28D0CEC101}|CalculatorEngine\\CalculatorEngine.csproj|C:\\Users\\naa5\\Desktop\\\u043B\u0430\u0431\u044B C#\\Calc_Starter\\Calc_Starter\\calculatorengine\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{429B62D7-A754-484E-90B9-FA28D0CEC101}|CalculatorEngine\\CalculatorEngine.csproj|solutionrelative:calculatorengine\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FD2DF4-4FE9-491F-960B-4BFB55A6632F}|WindowsCalculator.csproj|c:\\users\\naa5\\desktop\\\u043B\u0430\u0431\u044B c#\\calc_starter\\calc_starter\\calcui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FD2DF4-4FE9-491F-960B-4BFB55A6632F}|WindowsCalculator.csproj|solutionrelative:calcui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FD2DF4-4FE9-491F-960B-4BFB55A6632F}|WindowsCalculator.csproj|C:\\Users\\naa5\\Desktop\\\u043B\u0430\u0431\u044B C#\\Calc_Starter\\Calc_Starter\\calcui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FD2DF4-4FE9-491F-960B-4BFB55A6632F}|WindowsCalculator.csproj|solutionrelative:calcui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{429B62D7-A754-484E-90B9-FA28D0CEC101}|CalculatorEngine\\CalculatorEngine.csproj|C:\\Users\\naa5\\Desktop\\\u043B\u0430\u0431\u044B C#\\Calc_Starter\\Calc_Starter\\calculatorengine\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{429B62D7-A754-484E-90B9-FA28D0CEC101}|CalculatorEngine\\CalculatorEngine.csproj|solutionrelative:calculatorengine\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FD2DF4-4FE9-491F-960B-4BFB55A6632F}|WindowsCalculator.csproj|C:\\Users\\naa5\\Desktop\\\u043B\u0430\u0431\u044B C#\\Calc_Starter\\Calc_Starter\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FD2DF4-4FE9-491F-960B-4BFB55A6632F}|WindowsCalculator.csproj|solutionrelative:assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CalcUI.cs",
+              "DocumentMoniker": "C:\\Users\\naa5\\Desktop\\\u043B\u0430\u0431\u044B C#\\Calc_Starter\\Calc_Starter\\CalcUI.cs",
+              "RelativeDocumentMoniker": "CalcUI.cs",
+              "ToolTip": "C:\\Users\\naa5\\Desktop\\\u043B\u0430\u0431\u044B C#\\Calc_Starter\\Calc_Starter\\CalcUI.cs",
+              "RelativeToolTip": "CalcUI.cs",
+              "ViewState": "AgIAAIsCAAAAAAAAAAA6wEICAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T14:28:10.343Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CalcUI.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\naa5\\Desktop\\\u043B\u0430\u0431\u044B C#\\Calc_Starter\\Calc_Starter\\CalcUI.cs",
+              "RelativeDocumentMoniker": "CalcUI.cs",
+              "ToolTip": "C:\\Users\\naa5\\Desktop\\\u043B\u0430\u0431\u044B C#\\Calc_Starter\\Calc_Starter\\CalcUI.cs [Design]",
+              "RelativeToolTip": "CalcUI.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T16:54:42.317Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\naa5\\Desktop\\\u043B\u0430\u0431\u044B C#\\Calc_Starter\\Calc_Starter\\CalculatorEngine\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "CalculatorEngine\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\naa5\\Desktop\\\u043B\u0430\u0431\u044B C#\\Calc_Starter\\Calc_Starter\\CalculatorEngine\\AssemblyInfo.cs",
+              "RelativeToolTip": "CalculatorEngine\\AssemblyInfo.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAowDsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T16:54:36.907Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Calculator.cs",
+              "DocumentMoniker": "C:\\Users\\naa5\\Desktop\\\u043B\u0430\u0431\u044B C#\\Calc_Starter\\Calc_Starter\\CalculatorEngine\\Calculator.cs",
+              "RelativeDocumentMoniker": "CalculatorEngine\\Calculator.cs",
+              "ToolTip": "C:\\Users\\naa5\\Desktop\\\u043B\u0430\u0431\u044B C#\\Calc_Starter\\Calc_Starter\\CalculatorEngine\\Calculator.cs",
+              "RelativeToolTip": "CalculatorEngine\\Calculator.cs",
+              "ViewState": "AgIAAI8AAAAAAAAAAAAswLoAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T16:54:33.367Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\naa5\\Desktop\\\u043B\u0430\u0431\u044B C#\\Calc_Starter\\Calc_Starter\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\naa5\\Desktop\\\u043B\u0430\u0431\u044B C#\\Calc_Starter\\Calc_Starter\\AssemblyInfo.cs",
+              "RelativeToolTip": "AssemblyInfo.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAowBUAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T16:54:41.114Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
